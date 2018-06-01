@@ -1,8 +1,7 @@
 | Software | sessions|
 |----------| ---------|
 | Vscode | command line, git, python, html, website lab |
-| gitbash | command line, git, website lab |
-| git | git, website lab |
+| git | command line, git, website lab |
 | firefox | html, website lab |
 | anaconda python 3.6 | python, databases, text, machine learning, twitter bots|
 | pandas | databases, machine learning | 
